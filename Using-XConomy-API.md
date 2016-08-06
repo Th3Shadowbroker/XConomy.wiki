@@ -58,13 +58,23 @@ Usage: `XConomy.GetOverrides();`
 
 
 **Write()**
+
 Return type: Is void
+
 Usage: 'XConomy.Write( "Your message!" );'
 
+
 **GetPermission()**
+
 Return type: Permission
+
 Usage: 'XConomy.GetPermission( USER, ADMIN, ATM )';
 
+
 **GetXConomy()**
-Return type: [XConomy: Main-Class](https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/main.java)
+
+Return type: [XConomy: Main-Class]
+(https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/main.java)
+
 Usage: 'XConomy.GetXConomy();'
+
