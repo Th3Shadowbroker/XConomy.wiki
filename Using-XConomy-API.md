@@ -10,7 +10,7 @@ Eclipse: Right-click on your project > Properties > Java Build Path > Libraries 
 NetBeans: Right-click on your project > Properties > Libraries > Add JAR/Folder
 
 
-**Second: **
+**Second:**
 Create a new API-Object with:
 
 
