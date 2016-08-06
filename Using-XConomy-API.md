@@ -11,6 +11,7 @@ NetBeans: Right-click on your project > Properties > Libraries > Add JAR/Folder
 
 
 **Second:**
+
 Create a new API-Object with:
 
 
@@ -18,26 +19,43 @@ Create a new API-Object with:
 
 
 **Last but not least**
+
 Use XConomyAPI !
 
 # Methods
 
 **GetPlayerAccount()**
-Return type: [Account](https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Objects/Account.java)
+
+Return type: [Account]
+(https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Objects/Account.java)
+
 Usage: `XConomy.GetPlayerAccount( Player/OfflinePlayer/UUID );`
 
+
 **GetCurrencyName()**
+
 Return type: String
+
 Usage: `XConomy.GetCurrencyName( SHORTNAME/FULLNAME );`
 
+
 **GetCache()**
-Return type: [PlayerCache](https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Cache/PlayerCache.java)
+
+Return type: [PlayerCache]
+(https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Cache/PlayerCache.java)
+
 Usage: `XConomy.GetCache();`
 
+
 **GetOverrides()**
+
 IMPORTANT: WORKING IN LATER VERSIONS
-Return type: [OverrideManager](https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Addons/OverrideManager.java)
+
+Return type: [OverrideManager]
+(https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Addons/OverrideManager.java)
+
 Usage: `XConomy.GetOverrides();`
+
 
 **Write()**
 Return type: Is void
