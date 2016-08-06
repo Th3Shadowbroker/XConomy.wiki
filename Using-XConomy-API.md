@@ -1,8 +1,11 @@
 # How to use
 
 **First add XConomy to your dependencies:**
+
 Eclipse: Right-click on your project > Properties > Java Build Path > Libraries > Add external jar
+
 NetBeans: Right-click on your project > Properties > Libraries > Add JAR/Folder
+
 
 **Second: **
 Create a new API-Object with:
