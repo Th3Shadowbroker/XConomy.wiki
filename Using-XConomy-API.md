@@ -18,9 +18,12 @@ Create a new API-Object with:
 `XConomyAPI XConomy = new XConomyAPI( <Your Plugin> )`
 
 
-**Last but not least**
+**Last but not least:**
 
 Use XConomyAPI !
+
+# IMPORTANT:
+**To prevent XConomy from doing weird things like transform 1.45 to 1.450000000 use the DoubleFormatter-Class if a double has more than 2 numbers behind the comma.**
 
 # Methods
 
