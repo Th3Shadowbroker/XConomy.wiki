@@ -57,21 +57,21 @@ IMPORTANT: WORKING IN LATER VERSIONS
 Return type: [OverrideManager]
 (https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/Addons/OverrideManager.java)
 
-Usage: `XConomy.GetOverrides();`
+Usage: ` XConomy.GetOverrides(); `
 
 
 **Write()**
 
 Return type: Is void
 
-Usage: 'XConomy.Write( "Your message!" );'
+Usage: `XConomy.Write( "Your message!" );`
 
 
 **GetPermission()**
 
 Return type: Permission
 
-Usage: 'XConomy.GetPermission( USER, ADMIN, ATM )';
+Usage: `XConomy.GetPermission( USER, ADMIN, ATM );`
 
 
 **GetXConomy()**
@@ -79,5 +79,5 @@ Usage: 'XConomy.GetPermission( USER, ADMIN, ATM )';
 Return type: [XConomy: Main-Class]
 (https://github.com/Th3Shadowbroker/XConomy/blob/master/src/net/th3shadowbroker/XConomy/main.java)
 
-Usage: 'XConomy.GetXConomy();'
+Usage: `XConomy.GetXConomy();`
 
